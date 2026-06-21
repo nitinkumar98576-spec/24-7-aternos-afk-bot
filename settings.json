@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "ShadowCraftSMP-JuGs.aternos.me",
+    "port": 46741,
     "version": "1.20.1",
     "try-creative": false
   },
